@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic-Tac-Toe Glow</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Splash Screen -->
+  <div id="splash-screen">
+    <h2>Welcome to Tic-Tac-Toe</h2>
+    <p>🧠 Sharpen your logic. 💡 Embrace strategy. 🎯 Play with purpose.</p>
+    <blockquote>“Every move is a chance to grow. Play with purpose.”</blockquote>
+    <button onclick="startGame()">✨ Start Game</button>
+  </div>
+
+  <!-- Game Mode Selection -->
+  <h1>Tic-Tac-Toe</h1>
+  <div class="game-mode">
+    <button onclick="setMode('human')">2 Player</button>
+    <button onclick="setMode('computer')">Vs Computer</button>
+  </div>
+
+  <!-- Game Board -->
+  <div class="board" id="board"></div>
+
+  <!-- Status and Controls -->
+  <div class="status" id="status"></div>
+  <button onclick="resetGame()">🔄 Restart</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
